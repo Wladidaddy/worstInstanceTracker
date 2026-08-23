@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: worstInstanceTracker
+## Notes: Instance Lockout & History Tracker for OctoWoW (1.12.1)
+## SavedVariables: worstInstanceTrackerDB
+worstInstanceTracker.lua
